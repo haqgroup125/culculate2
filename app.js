@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+const { useState } = React;
 
-export default function Calculator() {
+function Calculator() {
   const [display, setDisplay] = useState('0');
   const [equation, setEquation] = useState('');
   const [prev, setPrev] = useState(null);
@@ -137,3 +137,5 @@ export default function Calculator() {
     </div>
   );
 }
+
+ReactDOM.render(<Calculator />, document.getElementById('root'));
